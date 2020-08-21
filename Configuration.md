@@ -1,3 +1,5 @@
+For a sample configuration showcasing how to not use any PlaceholderAPI placeholders, check https://github.com/iCaitlyn/MoreFish/wiki/Sample-Configuration-For-1.15
+
 ## General
 
 `locale: 'en'`
