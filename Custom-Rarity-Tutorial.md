@@ -32,7 +32,9 @@ rarity-list:
 `catch-announce` set the way to send catching messages. _This property is optional._
 * '-1' means server broadcast
 * '0' is only for the catcher
-* A positive number means the radius of announcing messages. When this number is set to '100', the players in 100 blocks will receive the message.
+* A positive number means the radius of announcing messages.
+
+_When this number is set to '100', the players in 100 blocks will receive the message._
 
 `skip-item-format` makes your fish do not have the fish-item-format. (No display name, no lore.) Default value is false.
 
