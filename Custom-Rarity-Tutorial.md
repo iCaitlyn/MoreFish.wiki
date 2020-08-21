@@ -39,7 +39,7 @@ _When this number is set to '100', the players in 100 blocks will receive the me
 `skip-item-format` makes your fish do not have the fish-item-format. (No display name, no lore.) Default value is false.
 
 `no-display` toggles showing the display name on fishing messages.
-When this value is true, %fish_with_rarity% variable will return only the fish's name with color, without the rarity. Refer to https://github.com/iCaitlyn/more-fish/wiki/Configuration#messages
+When this value is true, %fish_with_rarity% variable will return only the fish's name with color, without the rarity. Refer to https://github.com/iCaitlyn/MoreFish/wiki/Configuration#messages
 
 `firework` launches blue firework on catcher.
 
