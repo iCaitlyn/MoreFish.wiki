@@ -151,6 +151,7 @@ The default way to send the messages.
 * '-1' means server broadcast
 * '0' is only for the catcher
 * A positive number means the radius of announcing messages.
+
 _When this number is set to '100', the players in 100 blocks will receive the message._
 _This value may be ignored if caught fish has own way to announce._
 
