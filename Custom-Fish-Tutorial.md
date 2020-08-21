@@ -26,12 +26,12 @@ rarity_name:
 
 `display-name` means the display name of your fish.
 
-`lore` means the lore of your fish item. This value is optional.
+`lore` means the lore of your fish item. _This value is optional._
 
 `length-min` and `length-max` are the variables that determine the length of fish. You can set this value with a real number.
 
 `icon` means the icon of your fish item.
-Only `icon.id` path is required, and the others are optional.
+Only `icon.id` path is required, and _the others are optional_.
 
 ### Properties
 
@@ -45,9 +45,9 @@ Only `icon.id` path is required, and the others are optional.
 * _skull-texture_ - Base64 code value for custom skull texture (e.g. eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNmY5OWI1ODBkNDVhNzg0ZTdhOTY0ZTdkM2IxZjk3Y2VjZTc0OTExMTczYmQyMWMxZDdjNTZhY2RjMzg1ZWQ1In19fQ==)
 * other placeholders from PlaceholderAPI plugin
 
-`commands` is the list of commands which will be sent by server when the fish was caught. This value isn't always required.
+`commands` is the list of commands which will be sent by server when the fish was caught. _This value is optional._
 
-`catch-announce` sets the method used for sending catching messages. This property is optional.
+`catch-announce` sets the method used for sending catching messages. _This property is optional._
 * '-1' means server broadcast
 * '0' is only for the catcher
 * A positive number means the radius of announcing messages. (e.g. When this number is set to '100', the players in 100 blocks will receive the message.)
@@ -76,4 +76,4 @@ When this value is true, %fish_with_rarity% variable will return only the fish's
 `firework` launches blue firework on catcher. Default value is from rarity.
 
 `additional-price` is bonus price to be used for Fish Shop.
-(Price = (Length × Multiplier) + Additional Price From Rarity + Additional Price From Fish Type)
+_(Price = (Length × Multiplier) + Additional Price From Rarity + Additional Price From Fish Type)_
