@@ -1,6 +1,8 @@
 
 
 You can add your own fish, with the only limits being your creativity.
+
+## Example Configuration
 ```
 rarity_name:
   InternalNameHere:
@@ -22,6 +24,8 @@ rarity_name:
     conditions:
     - "time|night"
 ```
+
+## Properties Explanation
 `rarity_name` means the rarity of your fish.
 
 `display-name` means the display name of your fish.
