@@ -76,7 +76,7 @@ messages:
   top-number: 3
 ```
 
-## fish_en.yml
+## locale/fish_en.yml
 
 ```YAML
 #
@@ -328,7 +328,7 @@ fish-list:
           - "minecraft:effect give @p minecraft:regeneration 2 127"
 ```
 
-## lang_en.yml
+## locale/lang_en.yml
 
 ```YAML
 #
