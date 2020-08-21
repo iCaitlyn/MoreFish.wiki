@@ -1,5 +1,7 @@
 This section contains sample configuration, modified from the default, to show how it should be set up without relying on placeholders.
 
+For more details on what each of the configuration does, check https://github.com/iCaitlyn/MoreFish/wiki/Configuration
+
 ## config.yml
 
 ```YAML
