@@ -211,7 +211,7 @@ v%length% - The length of fish
 ## Fish List
 
 The list of custom fish. You can edit it to your own taste.
-For details, see [Custom Fish Tutorial](https://github.com/iCaitlyn/more-fish/wiki/Custom-Fish-Tutorial).
+For details, see [Custom Fish Tutorial](https://github.com/iCaitlyn/MoreFish/wiki/Custom-Fish-Tutorial).
 
 ## Language File
 
