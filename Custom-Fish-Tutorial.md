@@ -56,15 +56,15 @@ Only `icon.id` path is required, and the others are optional.
 
 ### Conditions
 
-* raining - **boolean** whether it's raining (ex. "raining|false")
-* thundering - **boolean** whether it's thundering (ex. "thundering|true")
-* time - **string [day, night]** whether it's day or night (ex. "time|night")
+* raining - **boolean** whether it's raining (e.g. "raining|false")
+* thundering - **boolean** whether it's thundering (e.g. "thundering|true")
+* time - **string [day, night]** whether it's day or night (e.g. "time|night")
 * biome - **strings... [[biome names](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/block/Biome.html)]** conditional biomes where the catcher should be in one of them (e.g. "biome|jungle|jungle_edge|jungle_hills|modified_jungle|modified_jungle_edge")
 * enchantment - **string [ench id] and integer [level]** required enchantments that the catcher's fishing rod must have (e.g. "enchantment|luck_of_the_sea|1")
 * level - **integer** required xp level of the catcher
-* contest - **boolean** whether fishing contest is ongoing (ex. "contest|true")
+* contest - **boolean** whether fishing contest is ongoing (e.g. "contest|true")
 * potion-effect - **string [effect id] and integer [amplifier]** required potion effect and amplifier (amplifier starts with 0) (e.g. "potioneffect|minecraft:luck|0")
-* location-y - **integer [min] and integer [max]** required specific y-axis (ex. "location-y|0|65")
+* location-y - **integer [min] and integer [max]** required specific y-axis (e.g. "location-y|0|65")
 * mcmmo-skill - **string [skill type] and integer [level]** required skill level of the catcher (e.g. "mcmmo-skill|fishing|10")
 * worldguard-region - **string** whether the catcher is in specific region (ex. "worldguard-region|fishery")
 
