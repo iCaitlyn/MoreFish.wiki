@@ -47,7 +47,7 @@ Only `icon.id` path is required, and _the others are optional_.
 * _unbreakable_ - unbreakable option
 * _skull-uuid_ - uuid of a player for player heads
 * _skull-texture_ - Base64 code value for custom skull texture (e.g. eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNmY5OWI1ODBkNDVhNzg0ZTdhOTY0ZTdkM2IxZjk3Y2VjZTc0OTExMTczYmQyMWMxZDdjNTZhY2RjMzg1ZWQ1In19fQ==)
-* other placeholders from PlaceholderAPI plugin
+* ~~other placeholders from PlaceholderAPI plugin~~
 
 `commands` is the list of commands which will be sent by server when the fish was caught. _This value is optional._
 
