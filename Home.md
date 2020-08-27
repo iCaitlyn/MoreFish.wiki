@@ -10,3 +10,6 @@ Welcome to the MoreFish wiki!
 ## Useful Links
 * [Releases](https://github.com/elsiff/more-fish/releases)
 * [Spigot Resource](https://www.spigotmc.org/resources/morefish.22926/)
+
+## Important Warning
+MoreFish only works with up to PlaceholderAPI-2.10.6. Newer versions removes the old placeholder classes completely, causing the plugin to break.
